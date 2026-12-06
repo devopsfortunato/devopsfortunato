@@ -22,7 +22,7 @@
 | [Sparkfire](https://github.com/devopsfortunato/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 10 |
 | [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/devopsfortunato/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 8 |
 | [demo-avellino-linux-day-2024](https://github.com/devopsfortunato/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
-| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/devopsfortunato/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 6 |
+| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/devopsfortunato/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 8 |
 
 ---
 
