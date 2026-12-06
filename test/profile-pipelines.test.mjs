@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 
+import { extractProjects } from "../scripts/update-project-stars.mjs";
+
 const readme = await readFile(new URL("../README.md", import.meta.url), "utf8");
 const blogWorkflow = await readFile(
   new URL("../.github/workflows/blog-post-workflow.yml", import.meta.url),
@@ -12,9 +14,15 @@ test("README links to the requested X account", () => {
   assert.match(readme, /\(https:\/\/x\.com\/devopsfortunato\)/);
 });
 
-test("profile views badge uses a counter GitHub's image proxy can fetch", () => {
-  assert.match(readme, /https:\/\/hits\.sh\/github\.com\/MovieMaker93\.svg/);
-  assert.doesNotMatch(readme, /komarev\.com/);
+test("README omits legacy handles and third-party profile view counters", () => {
+  assert.doesNotMatch(readme, /MovieMaker93/i);
+  assert.doesNotMatch(readme, /hits\.sh|komarev\.com/);
+});
+
+test("README Featured Projects table parses cleanly for the star updater", () => {
+  const projects = extractProjects(readme);
+  assert.equal(projects.length, 5);
+  assert.ok(projects.every(({ owner }) => owner === "devopsfortunato"));
 });
 
 test("blog updater uses the local script", () => {

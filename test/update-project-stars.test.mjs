@@ -9,12 +9,12 @@ import {
 } from "../scripts/update-project-stars.mjs";
 
 const featuredProjectsReadme = `Before
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-| [alpha](https://github.com/example/alpha) | First project | ⭐ 1 |
-| [beta](https://github.com/example/beta) | Second project | ⭐ 20 |
+| [alpha](https://github.com/example/alpha) | First project | ★ 1 |
+| [beta](https://github.com/example/beta) | Second project | ★ 20 |
 
 ---
 After`;
@@ -27,12 +27,12 @@ test("extracts repositories from the Featured Projects table", () => {
 });
 
 test("extracts and updates every row in an indented table without outer pipes", () => {
-  const readme = `## 🚀 Featured Projects
+  const readme = `## Featured Projects
 
   Project | Description | Stars
   ------- | ----------- | :----:
-  [alpha](https://github.com/example/alpha) | First project | ⭐ 1
-  [beta](https://github.com/example/beta) | Second project | ⭐ 20
+  [alpha](https://github.com/example/alpha) | First project | ★ 1
+  [beta](https://github.com/example/beta) | Second project | ★ 20
 
 ---`;
 
@@ -49,18 +49,18 @@ test("extracts and updates every row in an indented table without outer pipes", 
       ]),
     ),
     readme
-      .replace("⭐ 1", "⭐ 7")
-      .replace("⭐ 20", "⭐ 24"),
+      .replace("★ 1", "★ 7")
+      .replace("★ 20", "★ 24"),
   );
 });
 
 test("updates every row in a table with mixed outer-pipe formatting", () => {
-  const readme = `## 🚀 Featured Projects
+  const readme = `## Featured Projects
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-  | [alpha](https://github.com/example/alpha) | First project | ⭐ 1 |
-  [beta](https://github.com/example/beta) | Second project | ⭐ 20
+  | [alpha](https://github.com/example/alpha) | First project | ★ 1 |
+  [beta](https://github.com/example/beta) | Second project | ★ 20
 
 ---`;
 
@@ -77,8 +77,8 @@ test("updates every row in a table with mixed outer-pipe formatting", () => {
       ]),
     ),
     readme
-      .replace("⭐ 1", "⭐ 7")
-      .replace("⭐ 20", "⭐ 24"),
+      .replace("★ 1", "★ 7")
+      .replace("★ 20", "★ 24"),
   );
 });
 
@@ -104,12 +104,12 @@ test("replaces only Featured Projects star cells", () => {
       ]),
     ),
     `Before
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-| [alpha](https://github.com/example/alpha) | First project | ⭐ 7 |
-| [beta](https://github.com/example/beta) | Second project | ⭐ 24 |
+| [alpha](https://github.com/example/alpha) | First project | ★ 7 |
+| [beta](https://github.com/example/beta) | Second project | ★ 24 |
 
 ---
 After`,
@@ -119,7 +119,7 @@ After`,
 test("does not replace a star count in a project description", () => {
   const readme = featuredProjectsReadme.replace(
     "First project",
-    "First project has ⭐ 99",
+    "First project has ★ 99",
   );
 
   assert.equal(
@@ -130,7 +130,7 @@ test("does not replace a star count in a project description", () => {
         ["example/beta", 24],
       ]),
     ),
-    readme.replace("⭐ 1 |", "⭐ 7 |").replace("⭐ 20 |", "⭐ 24 |"),
+    readme.replace("★ 1 |", "★ 7 |").replace("★ 20 |", "★ 24 |"),
   );
 });
 
@@ -155,8 +155,8 @@ test("throws when a Featured Projects table contains malformed data rows", () =>
 
 test("fails closed when a pipe-less table data row is malformed", () => {
   const readme = featuredProjectsReadme.replace(
-    "| [beta](https://github.com/example/beta) | Second project | ⭐ 20 |",
-    "[beta](https://gitlab.com/example/beta) | Second project | ⭐ 20",
+    "| [beta](https://github.com/example/beta) | Second project | ★ 20 |",
+    "[beta](https://gitlab.com/example/beta) | Second project | ★ 20",
   );
 
   assert.throws(
@@ -166,7 +166,7 @@ test("fails closed when a pipe-less table data row is malformed", () => {
 });
 
 test("uses a distinct error when the table contains no repository rows", () => {
-  const readme = `## 🚀 Featured Projects
+  const readme = `## Featured Projects
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
@@ -181,7 +181,7 @@ test("uses a distinct error when the table contains no repository rows", () => {
 
 test("does not change lookalike project rows outside Featured Projects", () => {
   const readme = `${featuredProjectsReadme}
-| [alpha](https://github.com/example/alpha) | Outside section | ⭐ 1 |`;
+| [alpha](https://github.com/example/alpha) | Outside section | ★ 1 |`;
 
   const updated = replaceStarCounts(
     readme,
@@ -193,7 +193,7 @@ test("does not change lookalike project rows outside Featured Projects", () => {
 
   assert.match(
     updated,
-    /\| \[alpha\]\(https:\/\/github\.com\/example\/alpha\) \| Outside section \| ⭐ 1 \|$/,
+    /\| \[alpha\]\(https:\/\/github\.com\/example\/alpha\) \| Outside section \| ★ 1 \|$/,
   );
 });
 

@@ -1,41 +1,32 @@
-<div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Alfonso Fortunato — DevSecOps Engineer" />
-</div>
+# Alfonso Fortunato
 
-<div align="center">
+**Platform Engineer · Kubernetes & DevSecOps** — Lugano, Switzerland (remote EU / UTC+1)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alfonsofortunato/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/devopsfortunato)
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=hugo&logoColor=white)](https://alfonsofortunato.com)
-[![Email](https://img.shields.io/badge/ProtonMail-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:fortunato.alfonso@proton.me)
-![Profile views](https://hits.sh/github.com/MovieMaker93.svg?style=for-the-badge&label=Profile%20Views&color=7aa2f7&labelColor=1a1b27&extraCount=2170)
-
-</div>
+[alfonsofortunato.com](https://alfonsofortunato.com) · [LinkedIn](https://linkedin.com/in/alfonsofortunato/) · [X](https://x.com/devopsfortunato) · [Email](mailto:fortunato.alfonso@proton.me)
 
 ---
 
-## 🧑‍💻 About Me
+6+ years building regulated Kubernetes and OpenShift platforms that pass audit and survive production — 10+ clusters operated, 50%+ CVE reduction, supply-chain security, and self-service developer platforms.
 
-I'm a **DevSecOps Engineer** based in **Lugano, Switzerland**. I moved from full-stack development to cloud-native infrastructure and never looked back.
-
-- 🏅 **CKA · CKAD · KCNA · KCSA** · Sysdig Kraken Hunter · Snyk Certified Technical Professional
-- 🤖 Running **local LLMs** (llama.cpp, Ollama) on an RTX 4070 Ti and a DGX Spark, and testing frontier models on real workflows
-- 📝 Writing about DevOps, cloud-native, and AI at [alfonsofortunato.com](https://alfonsofortunato.com)
+- **Certifications:** CKA · CKAD · KCSA · KCNA · Sysdig Kraken Hunter · Snyk Certified Technical Professional
+- **Local AI (side project):** Benchmarking and serving open-weight models on one NVIDIA DGX Spark (vLLM, TensorFold, llama.cpp, Ollama) — no hype, no vendor numbers
+- **Open for work:** Looking for Platform Engineering and DevSecOps roles in regulated, product, or cloud-native teams (Switzerland / remote EU) — [get in touch](mailto:fortunato.alfonso@proton.me)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-| [devpod-dotfiles-chezmoi](https://github.com/devopsfortunato/devpod-dotfiles-chezmoi) | Cross-platform dotfiles for Zsh, Tmux, Neovim & Bitwarden — works on workstations, DevPods, and DevContainers | ⭐ 27 |
-| [Sparkfire](https://github.com/devopsfortunato/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, and video | ⭐ 10 |
-| [demo-avellino-linux-day-2024](https://github.com/devopsfortunato/demo-avellino-linux-day-2024) | Linux Day 2024 demo: secure your container images with Trivy and Copacetic | ⭐ 6 |
-| [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/devopsfortunato/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command recipe to serve Qwen3.8-Flash-Next FP4 on a single DGX Spark | ⭐ 8 |
+| [devpod-dotfiles-chezmoi](https://github.com/devopsfortunato/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 27 |
+| [Sparkfire](https://github.com/devopsfortunato/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 10 |
+| [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/devopsfortunato/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 8 |
+| [demo-avellino-linux-day-2024](https://github.com/devopsfortunato/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
+| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/devopsfortunato/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 6 |
 
 ---
 
-## 📝 Latest from the Blog
+## Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Fonzie: three weeks of teaching a 4B model when to look things up](https://alfonsofortunato.com/writing/fonzie-teaching-a-4b-model-when-to-look-things-up.html)

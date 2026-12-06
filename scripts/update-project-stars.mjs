@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const README_PATH = new URL("../README.md", import.meta.url);
-const SECTION_HEADING = "## 🚀 Featured Projects";
+const SECTION_HEADING = "## Featured Projects";
 const MINIMUM_RATE_LIMIT_DELAY_MS = 60_000;
 const PROJECT_CELL =
   /^\[[^\]]+\]\(https:\/\/github\.com\/([^/\s)]+)\/([^/\s)]+)\/?\)$/;
@@ -58,7 +58,7 @@ function isSeparator(cells) {
 function projectRow(line, index) {
   const cells = tableCells(line);
   const project = cells?.[0].match(PROJECT_CELL);
-  const stars = cells?.[2].match(/^⭐\s+(\d+)$/);
+  const stars = cells?.[2].match(/^(?:★|⭐)\s+(\d+)$/);
   if (!project || !stars) {
     return null;
   }
@@ -118,7 +118,7 @@ export function replaceStarCounts(readme, counts) {
     }
 
     lines[index] = line.replace(
-      /(⭐\s*)\d+(\s*\|?\s*)$/,
+      /((?:★|⭐)\s*)\d+(\s*\|?\s*)$/,
       `$1${counts.get(project)}$2`,
     );
   }
